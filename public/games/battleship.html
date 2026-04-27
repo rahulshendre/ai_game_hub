@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battleship</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="game-screen">
+      <div class="top-bar">
+        <h2>Battleship</h2>
+        <div class="controls">
+          <button class="btn" id="voiceBtn">Voice Play</button>
+          <button class="btn" id="restartBtn">Restart</button>
+        </div>
+      </div>
+
+      <div class="scoreboard" id="scoreboard"></div>
+      <div class="status-pill" id="status">Loading game...</div>
+      <div class="ai-pill" id="voiceStatus">Voice: say "play 3".</div>
+      <p class="legend">Click enemy grid cells to fire. Your ships are shown in blue.</p>
+
+      <div class="board-wrap">
+        <div class="panel">
+          <h3>Your Board</h3>
+          <div class="grid" id="playerGrid"></div>
+          <p class="legend" id="playerSunk"></p>
+        </div>
+        <div class="panel">
+          <h3>Enemy Board</h3>
+          <div class="grid" id="enemyGrid"></div>
+          <p class="legend" id="enemySunk"></p>
+        </div>
+      </div>
+    </div>
+    <script src="/games/battleship.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="game-screen">
+      <div class="top-bar">
+        <h2>Minesweeper</h2>
+        <div class="controls">
+          <button class="btn" id="aiHintBtn">AI Hint</button>
+          <button class="btn" id="aiMoveBtn">AI Move</button>
+          <button class="btn" id="voiceBtn">Voice Move</button>
+          <button class="btn" id="restartBtn">Restart</button>
+        </div>
+      </div>
+
+      <div class="scoreboard" id="scoreboard"></div>
+      <div class="status-pill" id="status">Loading game...</div>
+      <div class="ai-pill" id="aiInfo">AI: Waiting for game start...</div>
+      <div class="ai-pill" id="voiceStatus">Voice: say "flag 3" or "reveal 3".</div>
+      <p class="legend">Left click: reveal | Right click: flag</p>
+
+      <div class="panel">
+        <div class="grid" id="mineGrid"></div>
+      </div>
+    </div>
+    <script src="/games/minesweeper.js"></script>
+  </body>
+</html>

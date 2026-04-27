@@ -1,0 +1,12 @@
+{
+  "name": "game-hub",
+  "version": "1.0.0",
+  "description": "Human vs AI Game Hub with Minesweeper and Battleship",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Hub</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="hub-shell">
+      <div class="hub-header">
+        <h1 class="hub-title">Game Hub</h1>
+        <button class="btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          Dark mode
+        </button>
+      </div>
+      <p class="hub-subtitle">Choose a game to play</p>
+
+      <section class="dashboard">
+        <button class="game-card" data-game="/games/minesweeper.html">
+          <h3>Minesweeper</h3>
+          <p>Find all the mines without clicking on them</p>
+        </button>
+        <button class="game-card" data-game="/games/battleship.html">
+          <h3>Battleship</h3>
+          <p>Sink your opponent's ships before they sink yours</p>
+        </button>
+        <button class="game-card" data-game="/games/tictactoe.html">
+          <h3>Tic-Tac-Toe</h3>
+          <p>Get three in a row to win</p>
+        </button>
+      </section>
+
+      <main class="hub-main">
+        <div class="loading" id="loading">
+          <div class="loader-dot"></div>
+        </div>
+        <div class="empty-state" id="emptyState">
+          Select a game above to start playing
+        </div>
+        <iframe class="game-frame" id="gameFrame" title="Game Frame"></iframe>
+      </main>
+    </div>
+    <script src="/js/hub.js"></script>
+  </body>
+</html>

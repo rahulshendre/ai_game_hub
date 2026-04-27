@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="game-screen">
+      <div class="top-bar">
+        <h2>Tic-Tac-Toe</h2>
+        <div class="controls">
+          <button class="btn" id="voiceBtn">Voice Play</button>
+          <button class="btn" id="restartBtn">Restart</button>
+        </div>
+      </div>
+
+      <div class="scoreboard" id="scoreboard"></div>
+      <div class="status-pill" id="status">Loading game...</div>
+      <div class="ai-pill" id="voiceStatus">Voice: say "play 2".</div>
+      <p class="legend">You are X. AI is O.</p>
+
+      <div class="panel">
+        <div class="ttt-grid" id="tttGrid"></div>
+      </div>
+    </div>
+    <script src="/games/tictactoe.js"></script>
+  </body>
+</html>
