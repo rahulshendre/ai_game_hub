@@ -9,7 +9,8 @@ const LIGHT_THEME = "light";
 
 function getSavedTheme() {
   const savedTheme = localStorage.getItem(THEME_KEY);
-  return savedTheme === DARK_THEME ? DARK_THEME : LIGHT_THEME;
+  if (savedTheme === DARK_THEME || savedTheme === LIGHT_THEME) return savedTheme;
+  return DARK_THEME;
 }
 
 function applyTheme(theme) {
